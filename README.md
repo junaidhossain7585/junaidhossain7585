@@ -12,8 +12,11 @@ Final-year Computer Science student at East West University, Bangladesh.
 
 ## Interests
 
-- Applied AI/ML
+- AI engineering
+- AI/ML
+- Data science
 - AI security
+- Cybersecurity
 - Web development
 - Building useful products for students in Bangladesh
 
