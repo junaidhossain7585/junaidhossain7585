@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Md Junaid Hossain
 
-<!--
-**junaidhossain7585/junaidhossain7585** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Final-year Computer Science student at East West University, Bangladesh.
 
-Here are some ideas to get you started:
+## Currently learning
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Python
+- Data Structures & Algorithms
+- Operating Systems
+- Linux & Git
+- The foundations of AI/ML and cybersecurity
+
+## Interests
+
+- Applied AI/ML
+- AI security
+- Web development
+- Building useful products for students in Bangladesh
+
+## Currently building
+
+Web projects and study tools, while learning Git and GitHub properly.
